@@ -17,6 +17,15 @@ This project implements a real-time adaptive recommendation system that updates 
 - System avoids repeatedly recommending the same item
 - Tracks CTR proxy and category drift over time
 
+## CTR Proxy Over Time
+![CTR Trend](adaptive_outputs/ctr_proxy_trend.png)
+
+## Recommendation Quality Improvement
+![Score Trend](adaptive_outputs/positive_score_trend.png)
+
+## Category Adaptation Over Time
+![Category Shift](adaptive_outputs/category_shift_trend.png)
+
 ## Outputs
 - `user_history.csv`
 - `round_logs.csv`
