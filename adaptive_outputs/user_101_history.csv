@@ -1,0 +1,16 @@
+item_id,title,category,feedback
+6,Health Item 1,Health,like
+9,Health Item 4,Health,skip
+7,Health Item 2,Health,skip
+8,Health Item 3,Health,like
+10,Health Item 5,Health,click
+6,Health Item 1,Health,like
+9,Health Item 4,Health,click
+7,Health Item 2,Health,like
+8,Health Item 3,Health,like
+10,Health Item 5,Health,skip
+6,Health Item 1,Health,skip
+9,Health Item 4,Health,click
+7,Health Item 2,Health,skip
+3,AI Item 3,AI,click
+20,Education Item 5,Education,like
